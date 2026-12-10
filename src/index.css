@@ -177,6 +177,11 @@
   --shadow-hover: 0 8px 0 #111316;
 
   --shadow-level-0-white: 0 4px 0 #EEEEEE;
+
+
+  /* Shadow Effect */
+
+  --shadow-effect : 16px 1px 0px var(--color-primary);
 }
 
 /* ---------- Base ---------- */

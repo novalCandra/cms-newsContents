@@ -21,6 +21,8 @@ export const useHooksAuthLogin = () => {
             const response = await request.json();
             setEmail(response.data.email)
             sessionStorage.setItem("token", response.data.token)
+            sessionStorage.setItem("email", response.data.name)
+            // sessionStorage
             // document.cookie = `token=${response.data.token}; expriries` + new Date(9999, 0,1).toUTCString()
             navigate("/article")
         } catch (error) {

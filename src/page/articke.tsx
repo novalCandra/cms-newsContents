@@ -2,11 +2,13 @@ import { Copy, Download, Link, Plus } from "lucide-react"
 
 import { ToastContainer } from "react-toastify"
 import { UseHookArticleArtificial } from "../hooks/useHooksAi"
+import AsidebarCompoents from "../components/Aside"
+import { ConfigSidebar } from "../config/configSidebar"
 export default function Artickle() {
     const { setUrlLink, dataBerita, loading, isCopied, handleSubmit, hanldeCopyText, handleDownloadTxt, urlLink, formatedTextAi } = UseHookArticleArtificial()
     return (
         <>
-            <div className="container flex flex-col justify-center md:items-center max-w-full px-4 py-6 space-y-4 selection:bg-primary selection:text-white">
+            <div className="container flex flex-col justify-center md:items-center max-w-full px-4 py-6 space-y-4 selection:bg-primary selection:text-white relative">
                 <header className="flex flex-col space-y-2 justify-center text-center relative w-full md:w-180 md:gap-y-2">
                     <h1 className="font-sans text-headline-lg-mobile md:text-headline-lg lg:text-headline-xl flex flex-col md:flex-row md:gap-x-1 justify-center items-center">Paste a link. <span className="bg-[#ff5a4f] h-12 md:h-16 flex flex-col items-center justify-center  rounded-sm w-56 md:w-80 border-2 border-black shadow-level-1">Get the story.</span></h1>
                     <p className="font-sans text-body-md md:text-body-md xl:text-body-lg font-semibold text-gray-600 text-center selection:bg-primary selection:text-white">Zero clutter, no paywall popups, no AI hallucinations. Server-side structured extraction powered by Mozilla Readability & JSDOM.</p>
@@ -27,7 +29,7 @@ export default function Artickle() {
                             <input type="text" name="urlLink" id="urlLink" value={urlLink} onChange={(e) => setUrlLink(e.target.value)} className="bg-canvas border-2 border-black rounded-sm w-full h-10 px-2 text-black font-sans placeholder:text-black placeholder:font-sans placeholder:font-normal" placeholder="https://www.theverge.com/2024/5/nasa-voyager-1-telemetry-fix" />
                             <button disabled={loading} type="submit" className=" flex w-full h-10 md:h-12
             flex-row items-center justify-center gap-2
-          bg-primary
+            bg-primary
             border-2 border-black
             rounded-sm
             font-sans font-bold
@@ -98,6 +100,7 @@ export default function Artickle() {
                         </div>
                     </div>
                 </section>
+                <AsidebarCompoents ConfigSidebar={ConfigSidebar} />
             </div>
             <ToastContainer
                 position="top-right"
@@ -111,6 +114,8 @@ export default function Artickle() {
                 pauseOnHover
                 theme="light"
             />
+
+
         </>
     )
 }
