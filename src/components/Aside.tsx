@@ -29,7 +29,7 @@ export default function AsidebarCompoents({
       </div>
       <div>
         <ul className="flex flex-col space-y-6 justify-center items-center">
-          {ConfigSidebar.map((item) => {
+          {ConfigSidebar?.map((item) => {
             const IconItem = item.IconItem;
             return (
               <li key={item.id}>
@@ -39,7 +39,7 @@ export default function AsidebarCompoents({
                     `cursor-pointer  ${isActive ? "text-primary border-t-4 border-primary py-2" : "text-gray-400"} cursor-pointer flex flex-col space-y-2`
                   }
                 >
-                  <IconItem />
+                  {IconItem && <IconItem />}
                 </NavLink>
               </li>
             );

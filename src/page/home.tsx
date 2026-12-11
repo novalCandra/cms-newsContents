@@ -74,7 +74,7 @@ export default function HomePage() {
               ))
             : newsData?.map((item) => (
                 <div
-                  key={item}
+                  key={item.id}
                   className="bg-white w-full h-full md:h-140 lg:h-120 flex flex-col space-y-4 px-6 py-4 rounded-2xl ring-2 ring-black shadow-level-2"
                 >
                   <img
@@ -96,7 +96,7 @@ export default function HomePage() {
                   </p>
                   <hr className="text-gray-300" />
                   <a
-                    href={item.source_url}
+                    href={item.source_url ?? "#"}
                     target="_blank"
                     className="font-semibold bg-primary text-white w-full rounded-sm border-2 border-black text-center h-12 flex flex-col justify-center items-center text-lg shadow-level-2 "
                   >
