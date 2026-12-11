@@ -30,7 +30,7 @@ export default function AsidebarCompoents({
       <div>
         <ul className="flex flex-col space-y-6 justify-center items-center">
           {ConfigSidebar.map((item) => {
-            const IconItem = item.icon;
+            const IconItem = item.IconItem;
             return (
               <li key={item.id}>
                 <NavLink
