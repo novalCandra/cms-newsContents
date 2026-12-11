@@ -1,10 +1,10 @@
 import { Brain, Home, type LucideIcon } from "lucide-react";
 
-export interface TypesAsideBar {
+export type TypesAsideBar = {
   id: number;
   icon: LucideIcon;
   linkhref: string;
-}
+};
 
 export const ConfigSidebar: TypesAsideBar[] = [
   {
