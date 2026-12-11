@@ -35,8 +35,6 @@ export default function HomePage() {
       } catch (error) {
         setLoading(false);
         return console.log(error);
-      } finally {
-        setLoading(false);
       }
     };
 
