@@ -23,7 +23,7 @@ export default function HomePage() {
       const token: string = sessionStorage.getItem("token")!;
       try {
         setLoading(true);
-        const request = await fetch(`http://localhost:3000/api/news`, {
+        const request = await fetch(`${import.meta.env.VITE_API_URL}news`, {
           method: "GET",
           headers: {
             "Content-Type": "application/json",
@@ -35,6 +35,8 @@ export default function HomePage() {
       } catch (error) {
         setLoading(false);
         return console.log(error);
+      } finally {
+        setLoading(false);
       }
     };
 
