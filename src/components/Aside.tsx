@@ -34,7 +34,7 @@ export default function AsidebarCompoents({
             return (
               <li key={item.id}>
                 <NavLink
-                  to={item.linkhref}
+                  to={item.linkhref ?? "#"}
                   className={({ isActive }) =>
                     `cursor-pointer  ${isActive ? "text-primary border-t-4 border-primary py-2" : "text-gray-400"} cursor-pointer flex flex-col space-y-2`
                   }
