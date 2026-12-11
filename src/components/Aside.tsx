@@ -3,7 +3,12 @@ import LogoImage from "../assets/icons/logo.png";
 import { NavLink } from "react-router-dom";
 import type { TypesAsideBar } from "../config/configSidebar";
 
-export default function AsidebarCompoents({ ConfigSidebar }: TypesAsideBar[0]) {
+type TypeAsidebarAside = {
+  ConfigSidebar: TypesAsideBar[];
+};
+export default function AsidebarCompoents({
+  ConfigSidebar,
+}: TypeAsidebarAside) {
   async function hanleLogout() {
     const token: string = sessionStorage.getItem("token")!;
     try {

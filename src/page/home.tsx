@@ -106,7 +106,7 @@ export default function HomePage() {
               ))}
         </SkeletonTheme>
       </section>
-      <AsidebarCompoents ConfigSidebar={ConfigSidebar[0]} />
+      <AsidebarCompoents ConfigSidebar={ConfigSidebar} />
     </div>
   );
 }

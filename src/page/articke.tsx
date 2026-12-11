@@ -166,7 +166,7 @@ export default function Artickle() {
             </div>
           </div>
         </section>
-        <AsidebarCompoents ConfigSidebar={ConfigSidebar[0]} />
+        <AsidebarCompoents ConfigSidebar={ConfigSidebar} />
       </div>
       <ToastContainer
         position="top-right"
