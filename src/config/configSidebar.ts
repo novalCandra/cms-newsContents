@@ -2,19 +2,19 @@ import { Brain, Home, type LucideIcon } from "lucide-react";
 
 export type TypesAsideBar = {
   id: number;
-  icon?: LucideIcon;
+  IconItem?: LucideIcon;
   linkhref?: string;
 };
 
 export const ConfigSidebar: TypesAsideBar[] = [
   {
     id: 1,
-    icon: Home,
+    IconItem: Home,
     linkhref: "/home",
   },
   {
     id: 2,
-    icon: Brain,
+    IconItem: Brain,
     linkhref: "/article",
   },
 ];
