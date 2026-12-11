@@ -1,8 +1,9 @@
 import { LogOut } from "lucide-react";
 import LogoImage from "../assets/icons/logo.png";
 import { NavLink } from "react-router-dom";
-export default function AsidebarCompoents({ props }) {
-  const { ConfigSidebar } = props;
+import type { TypesAsideBar } from "../config/configSidebar";
+
+export default function AsidebarCompoents({ ConfigSidebar }: TypesAsideBar[0]) {
   async function hanleLogout() {
     const token: string = sessionStorage.getItem("token")!;
     try {
