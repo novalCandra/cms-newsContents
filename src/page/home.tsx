@@ -3,6 +3,7 @@ import AsidebarCompoents from "../components/Aside";
 import { ConfigSidebar } from "../config/configSidebar";
 import Skeleton, { SkeletonTheme } from "react-loading-skeleton";
 import "react-loading-skeleton/dist/skeleton.css";
+import ImageNotBagounrd from "../../public/icon/baground_news.png";
 type TypeNews = [
   {
     id: number;
@@ -46,9 +47,9 @@ export default function HomePage() {
   return (
     <div className="container bg-on-primary flex flex-col justify-center relative max-w-full">
       <header className="flex flex-col space-y-4 px-4 py-4 md:px-28 md:py-8">
-        <h1 className="text-3xl md:text-4xl font-bold font-sans">
+        {/*<h1 className="text-3xl md:text-4xl font-bold font-sans">
           Welcome Noval 👋
-        </h1>
+        </h1>*/}
         <p className="text-md md:text-xl font-semibold text-black font-sans">
           Explore the latest news curated on Sari.ai. Catch up on top stories
           and follow real-time updates as they happen.
@@ -78,7 +79,7 @@ export default function HomePage() {
                   className="bg-white w-full h-full md:h-140 lg:h-120 flex flex-col space-y-4 px-6 py-4 rounded-2xl ring-2 ring-black shadow-level-2"
                 >
                   <img
-                    src={item.image_url ?? "https://placehold.co/600x400"}
+                    src={item.image_url ?? ImageNotBagounrd}
                     className="w-100 h-52 md:w-full object-cover rounded-2xl ring-2 ring-black shadow-level-1"
                     alt="foto"
                   />
